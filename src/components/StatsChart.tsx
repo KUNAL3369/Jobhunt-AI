@@ -83,10 +83,10 @@ function StatsChart() {
 
   // ── Chart 3: Top Companies (Bar) ──────────────────
   const companyMap = jobs.reduce<Record<string, number>>((acc, job) => {
-    acc[job.company] = (acc[job.company] ?? 0) + 1
-    return acc
-  }, {})
-  const companyData = Object.entries(companyMap)
+  acc[job.company] = (acc[job.company] ?? 0) + 1
+  return acc
+   }, {})
+  const companyData: { company: string; count: number }[] = Object.entries(companyMap)
     .map(([company, count]) => ({ company: company.slice(0, 12), count }))
     .sort((a, b) => b.count - a.count)
     .slice(0, 5)
