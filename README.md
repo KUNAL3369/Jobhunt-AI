@@ -12,8 +12,8 @@
 
 ## 🏆 Built for TinyFish $2M Pre-Accelerator Hackathon 2026
 
-**Live Demo:** [jobhunt-ai.vercel.app](https://vercel.app)  
-**GitHub:** [github.com/KUNAL3369/jobhunt-ai](https://github.com/KUNAL3369)
+**Live Demo:** [jobhunt-ai.vercel.app](https://jobhunt-ai-ochre.vercel.app/)  
+**GitHub:** [github.com/KUNAL3369/jobhunt-ai](https://github.com/KUNAL3369/Jobhunt-AI)
 
 ---
 
